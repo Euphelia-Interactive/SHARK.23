@@ -8,3 +8,4 @@ Run `python3 decode.py` when the water settles.
 1. One stream swims forward, counting in twos.
 2. Another swims backward, counting in threes.
 3. Neither knows the other exists.
+4. Alone, each is noise — provably, honestly noise.
