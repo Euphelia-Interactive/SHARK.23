@@ -16,3 +16,4 @@ Run `python3 decode.py` when the water settles.
 9. What was veiled swims tail-first.
 10. 728 is 3^6 - 1; every byte fits in six ternary fins.
 11. Two more turnings and the currents touch.
+12. The Two circle each other, close enough to bite.
