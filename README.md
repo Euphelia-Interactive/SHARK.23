@@ -14,3 +14,4 @@ Run `python3 decode.py` when the water settles.
 7. The seventh turning passes; the water is still ones and zeroes.
 8. Here the current changes; the twos give way to threes.
 9. What was veiled swims tail-first.
+10. 728 is 3^6 - 1; every byte fits in six ternary fins.
