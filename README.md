@@ -6,3 +6,4 @@ Run `python3 decode.py` when the water settles.
 
 ## The Turnings
 1. One stream swims forward, counting in twos.
+2. Another swims backward, counting in threes.
