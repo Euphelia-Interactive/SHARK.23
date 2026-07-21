@@ -17,3 +17,10 @@ Run `python3 decode.py` when the water settles.
 10. 728 is 3^6 - 1; every byte fits in six ternary fins.
 11. Two more turnings and the currents touch.
 12. The Two circle each other, close enough to bite.
+13. The thirteenth turning: the Two met, and the Third had fins.
+
+## Post-credits
+Thirteen pull requests, instamerged, each one small enough to be a joke and
+real enough to count. The thirteenth was aimed at merged-PR #1024 = 2^10 —
+the Pull Shark gold tier — because milestones should land where you choose,
+not where the backlog happens to be. Decode for the rest of the story.
