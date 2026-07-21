@@ -11,3 +11,4 @@ Run `python3 decode.py` when the water settles.
 4. Alone, each is noise — provably, honestly noise.
 5. A key of a thousand and twenty-four coin flips.
 6. 2^10 flips: the shark's whole skeleton is chance.
+7. The seventh turning passes; the water is still ones and zeroes.
