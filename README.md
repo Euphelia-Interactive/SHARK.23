@@ -1,2 +1,8 @@
 # SHARK.23
-1,792 digits. Two currents. One shark.
+
+1,792 digits. Two currents. One swims forward in base 2; one swims backward in base 3.
+
+Run `python3 decode.py` when the water settles.
+
+## The Turnings
+1. One stream swims forward, counting in twos.
